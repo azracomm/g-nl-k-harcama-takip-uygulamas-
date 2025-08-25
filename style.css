@@ -1,0 +1,38 @@
+  body {
+      font-family: Arial;
+      padding: 2rem;
+      background: #f2f2f2;
+  }
+
+  .container {
+      max-width: 400px;
+      margin: auto;
+      background: white;
+      padding: 6rem;
+      border-radius: 8px;
+      box-shadow: 0 0 10px #ccc;
+
+  }
+
+  input {
+      margin-bottom: 1rem;
+      width: 100%;
+      padding: 8px;
+  }
+
+  button {
+      padding: 10px 20px;
+  }
+
+  .liste {
+      margin-top: 1.5rem;
+  }
+
+  .liste-item {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      background: #e3e3e3;
+      padding: 8px;
+      border-radius: 4px;
+  }
